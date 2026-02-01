@@ -61,7 +61,7 @@ A subnet mask, like 255.255.255.0 (/24 in CIDR), separates the IP into network I
 
 - An IPv4 address uses 32 bits total, split into 4 octets (8 bits each), allowing up to 2^(32-24) = 256 addresses (though .0 and .255 are reserved, leaving 254 usable hosts).
 
-![Subnet Masks](img/ip.png)
+![Subnet Masks](img/ip.jpg)
 
 ### What is a switch?
 A switch is an intelligent Layer 2 (OSI) device that learns MAC addresses and forwards data only to the intended port, reducing collisions and enabling full-duplex communication
