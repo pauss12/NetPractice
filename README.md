@@ -26,6 +26,30 @@ No compilation, installation, or additional dependencies are required for this p
 
 ## Resources
 
+### Core Networking Concepts
+
+**TCP/IP Addressing**: IPv4 uses 32-bit addresses (e.g., 192.168.1.10) split into network and host portions by subnet masks. CIDR notation like /24 = 255.255.255.0 defines 256 addresses (254 usable hosts).
+
+**Subnet Masks**: Separate network ID from host ID. /26 = 255.255.255.192 gives 64 addresses (62 hosts: first/last reserved). Example: 147.27.136.128/26 → hosts 129-190, broadcast 191.
+
+**Default Gateways**: IP address of router interface on local LAN. Hosts send non-local traffic here (e.g., Host A: 92.198.78.10/24 → gateway 92.198.78.1).
+
+**Routers**: Layer 3 devices connecting networks via IP routing tables. Forward packets between subnets/LANs using static/dynamic routes. Static example: `ip route 0.0.0.0 0.0.0.0 163.172.250.1`.
+
+**Switches**: Layer 2 devices using MAC tables for efficient unicast forwarding within VLAN/LAN, reducing broadcast domain vs. hubs.
+
+### OSI Model Layers (Key for NetPractice)
+
+| Layer | Name | Devices/Protocols | NetPractice Role |
+|-------|------|-------------------|------------------|
+| 7 | Application | HTTP, FTP | End-user apps |
+| 6 | Presentation | Encryption, compression | Data formatting |
+| 5 | Session | TCP session mgmt | Connection control |
+| **4** | **Transport** | **TCP/UDP** | **Reliable delivery** |
+| **3** | **Network** | **IP, ICMP, routers** | **Routing, IP addressing** ← **NetPractice focus** |
+| **2** | **Data Link** | **Ethernet, switches, MAC** | **LAN switching, ARP** |
+| **1** | **Physical** | **Cables, hubs, NICs** | **Bit transmission** |
+
 ### What is an IP? And Subnet Masks?
 
 An IP (Internet Protocol) address is a unique numerical label, like 192.168.1.10 (IPv4) or 2001:db8::1 (IPv6), assigned to devices for network identification and communication routing.
